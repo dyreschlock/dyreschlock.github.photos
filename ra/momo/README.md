@@ -1,5 +1,7 @@
 # Icons for the Wonder Momo RA set
 <a href="https://retroachievements.org/game/12568?unpublished=true">https://retroachievements.org/game/12568?unpublished=true</a>
+<a href="https://www.youtube.com/watch?v=fXMZZ6FsaR0">Youtube Longplay</a>
+
 
 <table>
 <tr>
@@ -83,7 +85,7 @@
 </tr>
 <tr>
   <td>10,000</td>
-  <td>20,000</td>
+  <td>15,000</td>
   <td>30,000</td>
 </tr>
 <tr>
