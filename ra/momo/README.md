@@ -1,12 +1,19 @@
 # Icons for the Wonder Momo RA set
 <a href="https://retroachievements.org/game/12568?unpublished=true">https://retroachievements.org/game/12568?unpublished=true</a>
 
-New Game Icons
-<img src="wonder-momo.png" />
-
-Stage Completion Achievements
+<table>
+<tr>
+  <th>New Game Icon</th>
+</tr>
+<tr>
+  <td><img src="wonder-momo.png" /></td>
+</tr>
+</table>
 
 <table>
+<tr>
+  <th colspan="5">Stage Completion Achievements</th>
+</tr>
 <tr>
   <td>Vol. 1 - Act 1</td>
   <td>Vol. 1 - Act 2</td>
@@ -61,12 +68,19 @@ Stage Completion Achievements
   <td><img src="653434.png" /></td>
 </tr>
 
-Full Game Completion - No Game Over
-<img src="653438.png" />
-
-Score Achievements
+<table>
+<tr>
+  <th>Full Game - No Game Over</th>
+</tr>
+<tr>
+  <td><img src="653438.png" /></td>
+</tr>
+</table>
 
 <table>
+<tr>
+  <th colspan="3">Score Achievements</th>
+</tr>
 <tr>
   <td>10,000</td>
   <td>20,000</td>
