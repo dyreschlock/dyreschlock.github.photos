@@ -89,3 +89,8 @@
   <td><img src="20.png" /></td>
 </tr>
 </table>
+
+5,000 = 30th (brown slate)
+15,000 = 20th (red slate)
+30,000 = 7th (purple slate)
+50,000 = 1st (gold slate)
